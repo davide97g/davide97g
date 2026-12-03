@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:54:25.925Z",
+  "generatedAt": "2026-12-03T05:02:26.822Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,11 +7,11 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 91
+    "publicRepos": 94
   },
   "contributions": {
-    "total": 1932,
-    "commits": 1860,
+    "total": 2001,
+    "commits": 1927,
     "pullRequests": 11,
     "issues": 3,
     "weeks": [
@@ -112,7 +112,7 @@
         },
         {
           "date": "2025-12-22",
-          "count": 11
+          "count": 10
         },
         {
           "date": "2025-12-23",
@@ -1586,27 +1586,27 @@
         },
         {
           "date": "2026-12-01",
-          "count": 60
+          "count": 63
+        },
+        {
+          "date": "2026-12-02",
+          "count": 67
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0
         }
       ]
     ]
   },
   "recent": [
     {
-      "name": "attraversa-milano",
-      "description": "Attraversa Milano: arcade a salti infinito, un piccione nella Milano di dicembre. Giorno 8 di Videogiochi della mia infanzia.",
-      "url": "https://github.com/davide97g/attraversa-milano",
+      "name": "rinascita",
+      "description": null,
+      "url": "https://github.com/davide97g/rinascita",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-01T23:38:58Z"
-    },
-    {
-      "name": "orto-assediato",
-      "description": "Orto Assediato — difendi l'orto dagli gnomi zombie. Videogiochi della mia infanzia, dicembre 2026.",
-      "url": "https://github.com/davide97g/orto-assediato",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-01T23:08:46Z"
+      "pushedAt": "2026-12-02T19:07:27Z"
     },
     {
       "name": "zanzara-tigre",
@@ -1614,51 +1614,59 @@
       "url": "https://github.com/davide97g/zanzara-tigre",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-01T23:02:21Z"
+      "pushedAt": "2026-12-02T16:29:17Z"
     },
     {
-      "name": "pinguino-volante",
-      "description": "Pizza Volante: Gennarino porta la pizza al concerto di Capodanno a Napoli con una Vespa volante. Gioco della serie Videogiochi della mia infanzia.",
-      "url": "https://github.com/davide97g/pinguino-volante",
+      "name": "tagliaerba-io",
+      "description": "Prato Matto: tosaerba contro tosaerba in un giardino rotondo. Videogiochi della mia infanzia, giorno 3.",
+      "url": "https://github.com/davide97g/tagliaerba-io",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-01T13:59:19Z"
+      "pushedAt": "2026-12-02T15:33:07Z"
     },
     {
-      "name": "botte-da-dojo",
-      "description": "Botte da Dojo: picchiaduro kawaii ispirato a Little Fighter 2. Ninja, samurai, kunoichi e tanuki monaco contro briganti, oni e il Darumone.",
-      "url": "https://github.com/davide97g/botte-da-dojo",
+      "name": "curva-pazza",
+      "description": "Curva Pazza: runner di folle con gli ultras allo stadio di notte (Three.js). Videogiochi della mia infanzia.",
+      "url": "https://github.com/davide97g/curva-pazza",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-01T13:59:16Z"
+      "pushedAt": "2026-12-02T14:28:53Z"
     },
     {
-      "name": "runeway",
-      "description": null,
-      "url": "https://github.com/davide97g/runeway",
-      "language": "GDScript",
+      "name": "gettone",
+      "description": "Gettone: gioco musicale a 5 corsie alla pista degli autoscontri della sagra. Videogiochi della mia infanzia.",
+      "url": "https://github.com/davide97g/gettone",
+      "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-01T13:58:47Z"
+      "pushedAt": "2026-12-02T10:43:12Z"
+    },
+    {
+      "name": "torre-hype",
+      "description": "La Torre dell'Hype: platform verticale pixel art a tema AI (giorno 1/31 di Videogiochi della mia infanzia)",
+      "url": "https://github.com/davide97g/torre-hype",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-02T10:29:13Z"
     }
   ],
   "videos": [
     {
-      "id": "gLUTT7ndQNA",
-      "title": "Videogame Challenge: Icy Tower (Giorno 1/31)",
-      "published": "2026-12-01T16:25:31+00:00",
-      "views": 228
+      "id": "QvX4v8ILIqQ",
+      "title": "31 giochi in 31 giorni: fin dove posso arrivare?",
+      "published": "2026-12-02T15:25:52+00:00",
+      "views": 43
     },
     {
-      "id": "hmmo7N7dUnc",
-      "title": "31 giorni, 31 videogiochi della mia infanzia rifatti con l'AI",
-      "published": "2026-11-30T16:47:29+00:00",
-      "views": 831
+      "id": "Iq98FE2V7oE",
+      "title": "Davide Ghiotto Live Stream",
+      "published": "2026-12-02T15:23:41+00:00",
+      "views": 0
     },
     {
-      "id": "ER3q161Oecg",
-      "title": "Orca: l'editor per chi usa troppi agenti AI",
-      "published": "2026-11-28T15:30:10+00:00",
-      "views": 1180
+      "id": "U0n64PiRcXg",
+      "title": "Ho spremuto 34 volte il mio abbonamento Claude: il plugin Orca per il tokenmaxxing",
+      "published": "2026-12-02T13:15:29+00:00",
+      "views": 96
     }
   ]
 }
