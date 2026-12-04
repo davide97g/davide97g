@@ -39,8 +39,8 @@
 
 <p>
 <a href="https://www.youtube.com/watch?v=QvX4v8ILIqQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="31 giochi in 31 giorni: fin dove posso arrivare?"></picture></a>
-<a href="https://www.youtube.com/watch?v=Iq98FE2V7oE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Davide Ghiotto Live Stream"></picture></a>
-<a href="https://www.youtube.com/watch?v=U0n64PiRcXg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Ho spremuto 34 volte il mio abbonamento Claude: il plugin Orca per il tokenmaxxing"></picture></a>
+<a href="https://www.youtube.com/watch?v=mF9Tb-QU8So"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Ho clonato Paper.io con Claude: tagliaerba.io · Giorno 3/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=Iq98FE2V7oE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Davide Ghiotto Live Stream"></picture></a>
 </p>
 
 <details>
@@ -71,4 +71,4 @@ The long version lives at **[davide97g.github.io/davide97g](https://davide97g.gi
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 3 Dec 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 4 Dec 2026"></picture>
