@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:57:54.670Z",
+  "generatedAt": "2026-12-05T14:23:21.866Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,12 +7,12 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 96
+    "publicRepos": 98
   },
   "contributions": {
-    "total": 2042,
-    "commits": 1967,
-    "pullRequests": 11,
+    "total": 2064,
+    "commits": 1987,
+    "pullRequests": 12,
     "issues": 3,
     "weeks": [
       [
@@ -262,7 +262,7 @@
         },
         {
           "date": "2026-01-26",
-          "count": 1
+          "count": 0
         },
         {
           "date": "2026-01-27",
@@ -1594,39 +1594,43 @@
         },
         {
           "date": "2026-12-03",
-          "count": 46
+          "count": 47
         },
         {
           "date": "2026-12-04",
-          "count": 0
+          "count": 5
+        },
+        {
+          "date": "2026-12-05",
+          "count": 17
         }
       ]
     ]
   },
   "recent": [
     {
-      "name": "fionda-acciaio",
-      "description": "Fionda d'Acciaio: slingshot physics game, mecha vs kaiju on a stormy coast. Day 16 of Videogiochi della mia infanzia.",
-      "url": "https://github.com/davide97g/fionda-acciaio",
-      "language": "TypeScript",
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
       "stars": 0,
-      "pushedAt": "2026-12-03T17:07:30Z"
+      "pushedAt": "2026-12-05T11:17:11Z"
     },
     {
-      "name": "allucina-io",
-      "description": "allucina.io: Slither-genre snake game on a giant chip, bots named like LLMs. Day 15 of Videogiochi della mia infanzia.",
-      "url": "https://github.com/davide97g/allucina-io",
+      "name": "puntina",
+      "description": "Puntina: gira la puntina intorno al perno e schiva tutto",
+      "url": "https://github.com/davide97g/puntina",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-03T17:07:28Z"
+      "pushedAt": "2026-12-05T02:05:48Z"
     },
     {
-      "name": "zanzara-tigre",
-      "description": "Giorno 4 di Videogiochi della mia infanzia: una zanzara tigre tra le racchette elettriche",
-      "url": "https://github.com/davide97g/zanzara-tigre",
+      "name": "girotondo",
+      "description": "Girotondo: schiva gli anelli intorno all'esagono che gira",
+      "url": "https://github.com/davide97g/girotondo",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-03T15:49:02Z"
+      "pushedAt": "2026-12-05T02:05:46Z"
     },
     {
       "name": "pixelish",
@@ -1634,43 +1638,43 @@
       "url": "https://github.com/davide97g/pixelish",
       "language": "GDScript",
       "stars": 0,
-      "pushedAt": "2026-12-03T13:54:17Z"
+      "pushedAt": "2026-12-04T13:53:59Z"
     },
     {
-      "name": "totem-turbo",
-      "description": "Totem Turbo: endless flyer a un tasto con un totem chibi col razzo. Videogiochi della mia infanzia, dicembre 2026.",
-      "url": "https://github.com/davide97g/totem-turbo",
+      "name": "pinguino-volante",
+      "description": "Pizza Volante: Gennarino porta la pizza al concerto di Capodanno a Napoli con una Vespa volante. Gioco della serie Videogiochi della mia infanzia.",
+      "url": "https://github.com/davide97g/pinguino-volante",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-03T13:34:52Z"
+      "pushedAt": "2026-12-04T13:53:38Z"
     },
     {
-      "name": "runeway",
-      "description": null,
-      "url": "https://github.com/davide97g/runeway",
-      "language": "GDScript",
+      "name": "chop-chop",
+      "description": "Chop Chop: arcade di tagli a tempo al banco della frutta (Three.js). Videogiochi della mia infanzia.",
+      "url": "https://github.com/davide97g/chop-chop",
+      "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-03T13:01:34Z"
+      "pushedAt": "2026-12-04T11:27:14Z"
     }
   ],
   "videos": [
     {
+      "id": "8KAanMjkelU",
+      "title": "Ho rifatto Plants vs Zombies con Claude (ma gli manca qualcosa) · Giorno 5/31",
+      "published": "2026-12-05T09:50:59+00:00",
+      "views": 581
+    },
+    {
+      "id": "u7QrnT2GTZ0",
+      "title": "Ho rifatto Flappy Bird con Claude: Zanzara Tigre · Giorno 4/31",
+      "published": "2026-12-04T09:00:37+00:00",
+      "views": 1035
+    },
+    {
       "id": "QvX4v8ILIqQ",
       "title": "31 giochi in 31 giorni: fin dove posso arrivare?",
       "published": "2026-12-03T09:40:36+00:00",
-      "views": 80
-    },
-    {
-      "id": "mF9Tb-QU8So",
-      "title": "Ho clonato Paper.io con Claude: tagliaerba.io · Giorno 3/31",
-      "published": "2026-12-03T09:15:17+00:00",
-      "views": 37
-    },
-    {
-      "id": "Iq98FE2V7oE",
-      "title": "Davide Ghiotto Live Stream",
-      "published": "2026-12-02T15:23:41+00:00",
-      "views": 0
+      "views": 109
     }
   ]
 }

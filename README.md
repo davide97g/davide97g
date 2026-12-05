@@ -38,9 +38,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/label-channel-dark.svg"><img width="100%" src="assets/profile/label-channel-light.svg" alt="Channel — Latest uploads on @davideghi"></picture>
 
 <p>
-<a href="https://www.youtube.com/watch?v=QvX4v8ILIqQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="31 giochi in 31 giorni: fin dove posso arrivare?"></picture></a>
-<a href="https://www.youtube.com/watch?v=mF9Tb-QU8So"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Ho clonato Paper.io con Claude: tagliaerba.io · Giorno 3/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=Iq98FE2V7oE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Davide Ghiotto Live Stream"></picture></a>
+<a href="https://www.youtube.com/watch?v=8KAanMjkelU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Ho rifatto Plants vs Zombies con Claude (ma gli manca qualcosa) · Giorno 5/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=u7QrnT2GTZ0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Ho rifatto Flappy Bird con Claude: Zanzara Tigre · Giorno 4/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=QvX4v8ILIqQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="31 giochi in 31 giorni: fin dove posso arrivare?"></picture></a>
 </p>
 
 <details>
@@ -71,4 +71,4 @@ The long version lives at **[davide97g.github.io/davide97g](https://davide97g.gi
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 4 Dec 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 5 Dec 2026"></picture>
