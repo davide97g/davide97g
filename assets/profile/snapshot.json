@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:23:21.866Z",
+  "generatedAt": "2026-12-06T14:26:05.358Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,44 +7,14 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 98
+    "publicRepos": 101
   },
   "contributions": {
-    "total": 2064,
-    "commits": 1987,
+    "total": 2106,
+    "commits": 2029,
     "pullRequests": 12,
     "issues": 3,
     "weeks": [
-      [
-        {
-          "date": "2025-11-30",
-          "count": 0
-        },
-        {
-          "date": "2025-12-01",
-          "count": 0
-        },
-        {
-          "date": "2025-12-02",
-          "count": 0
-        },
-        {
-          "date": "2025-12-03",
-          "count": 0
-        },
-        {
-          "date": "2025-12-04",
-          "count": 0
-        },
-        {
-          "date": "2025-12-05",
-          "count": 0
-        },
-        {
-          "date": "2025-12-06",
-          "count": 0
-        }
-      ],
       [
         {
           "date": "2025-12-07",
@@ -266,7 +236,7 @@
         },
         {
           "date": "2026-01-27",
-          "count": 2
+          "count": 1
         },
         {
           "date": "2026-01-28",
@@ -300,7 +270,7 @@
         },
         {
           "date": "2026-02-04",
-          "count": 7
+          "count": 5
         },
         {
           "date": "2026-02-05",
@@ -1586,7 +1556,7 @@
         },
         {
           "date": "2026-12-01",
-          "count": 64
+          "count": 66
         },
         {
           "date": "2026-12-02",
@@ -1602,19 +1572,57 @@
         },
         {
           "date": "2026-12-05",
-          "count": 17
+          "count": 55
+        }
+      ],
+      [
+        {
+          "date": "2026-12-06",
+          "count": 5
         }
       ]
     ]
   },
   "recent": [
     {
+      "name": "chop-chop",
+      "description": "Chop Chop: arcade di tagli a tempo al banco della frutta (Three.js). Videogiochi della mia infanzia.",
+      "url": "https://github.com/davide97g/chop-chop",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-06T12:57:38Z"
+    },
+    {
+      "name": "furia-olimpo",
+      "description": "Furia dell'Olimpo: arena fighter 3D in volo con gli dei greci (Godot 4)",
+      "url": "https://github.com/davide97g/furia-olimpo",
+      "language": "GDScript",
+      "stars": 0,
+      "pushedAt": "2026-12-06T12:13:41Z"
+    },
+    {
+      "name": "primo-al-mare",
+      "description": "Battle royale di torrenti: 80 corsi d'acqua, il primo al mare vince. Three.js + Bun, online multiplayer.",
+      "url": "https://github.com/davide97g/primo-al-mare",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-06T12:12:43Z"
+    },
+    {
+      "name": "divoratore",
+      "description": "Il Divoratore — Giorno 17 di Videogiochi della mia infanzia: sei il verme gigante del deserto",
+      "url": "https://github.com/davide97g/divoratore",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-05T19:23:35Z"
+    },
+    {
       "name": "homelab",
       "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
       "url": "https://github.com/davide97g/homelab",
       "language": "Swift",
       "stars": 0,
-      "pushedAt": "2026-12-05T11:17:11Z"
+      "pushedAt": "2026-12-05T18:44:06Z"
     },
     {
       "name": "puntina",
@@ -1623,58 +1631,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-05T02:05:48Z"
-    },
-    {
-      "name": "girotondo",
-      "description": "Girotondo: schiva gli anelli intorno all'esagono che gira",
-      "url": "https://github.com/davide97g/girotondo",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-05T02:05:46Z"
-    },
-    {
-      "name": "pixelish",
-      "description": "Pixelish: platform ritmico a pixel, giorno 8 di Videogiochi della mia infanzia",
-      "url": "https://github.com/davide97g/pixelish",
-      "language": "GDScript",
-      "stars": 0,
-      "pushedAt": "2026-12-04T13:53:59Z"
-    },
-    {
-      "name": "pinguino-volante",
-      "description": "Pizza Volante: Gennarino porta la pizza al concerto di Capodanno a Napoli con una Vespa volante. Gioco della serie Videogiochi della mia infanzia.",
-      "url": "https://github.com/davide97g/pinguino-volante",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-04T13:53:38Z"
-    },
-    {
-      "name": "chop-chop",
-      "description": "Chop Chop: arcade di tagli a tempo al banco della frutta (Three.js). Videogiochi della mia infanzia.",
-      "url": "https://github.com/davide97g/chop-chop",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-04T11:27:14Z"
     }
   ],
   "videos": [
     {
+      "id": "v-JnMoggbRI",
+      "title": "Ho rifatto Fruit Ninja con Claude, ma finisce in macedonia · Giorno 6/31",
+      "published": "2026-12-06T08:30:26+00:00",
+      "views": 667
+    },
+    {
       "id": "8KAanMjkelU",
       "title": "Ho rifatto Plants vs Zombies con Claude (ma gli manca qualcosa) · Giorno 5/31",
       "published": "2026-12-05T09:50:59+00:00",
-      "views": 581
+      "views": 780
     },
     {
       "id": "u7QrnT2GTZ0",
       "title": "Ho rifatto Flappy Bird con Claude: Zanzara Tigre · Giorno 4/31",
       "published": "2026-12-04T09:00:37+00:00",
-      "views": 1035
-    },
-    {
-      "id": "QvX4v8ILIqQ",
-      "title": "31 giochi in 31 giorni: fin dove posso arrivare?",
-      "published": "2026-12-03T09:40:36+00:00",
-      "views": 109
+      "views": 1072
     }
   ]
 }
