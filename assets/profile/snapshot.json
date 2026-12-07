@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:26:05.358Z",
+  "generatedAt": "2026-12-07T17:01:15.098Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 101
   },
   "contributions": {
-    "total": 2106,
-    "commits": 2029,
+    "total": 2108,
+    "commits": 2031,
     "pullRequests": 12,
     "issues": 3,
     "weeks": [
@@ -1579,11 +1579,39 @@
         {
           "date": "2026-12-06",
           "count": 5
+        },
+        {
+          "date": "2026-12-07",
+          "count": 2
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "girotondo",
+      "description": "Girotondo: schiva gli anelli intorno all'esagono che gira",
+      "url": "https://github.com/davide97g/girotondo",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-07T12:30:53Z"
+    },
+    {
+      "name": "totem-turbo",
+      "description": "Totem Turbo: endless flyer a un tasto con un totem chibi col razzo. Videogiochi della mia infanzia, dicembre 2026.",
+      "url": "https://github.com/davide97g/totem-turbo",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-07T11:58:48Z"
+    },
+    {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-06T20:54:22Z"
+    },
     {
       "name": "chop-chop",
       "description": "Chop Chop: arcade di tagli a tempo al banco della frutta (Three.js). Videogiochi della mia infanzia.",
@@ -1607,50 +1635,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-06T12:12:43Z"
-    },
-    {
-      "name": "divoratore",
-      "description": "Il Divoratore — Giorno 17 di Videogiochi della mia infanzia: sei il verme gigante del deserto",
-      "url": "https://github.com/davide97g/divoratore",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-05T19:23:35Z"
-    },
-    {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-05T18:44:06Z"
-    },
-    {
-      "name": "puntina",
-      "description": "Puntina: gira la puntina intorno al perno e schiva tutto",
-      "url": "https://github.com/davide97g/puntina",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-05T02:05:48Z"
     }
   ],
   "videos": [
     {
+      "id": "VX_NhzyW6_M",
+      "title": "Ho rifatto Learn to Fly in 2 ore e 45 con Claude · Giorno 7/31",
+      "published": "2026-12-07T09:15:10+00:00",
+      "views": 137
+    },
+    {
       "id": "v-JnMoggbRI",
       "title": "Ho rifatto Fruit Ninja con Claude, ma finisce in macedonia · Giorno 6/31",
       "published": "2026-12-06T08:30:26+00:00",
-      "views": 667
+      "views": 722
     },
     {
       "id": "8KAanMjkelU",
       "title": "Ho rifatto Plants vs Zombies con Claude (ma gli manca qualcosa) · Giorno 5/31",
       "published": "2026-12-05T09:50:59+00:00",
-      "views": 780
-    },
-    {
-      "id": "u7QrnT2GTZ0",
-      "title": "Ho rifatto Flappy Bird con Claude: Zanzara Tigre · Giorno 4/31",
-      "published": "2026-12-04T09:00:37+00:00",
-      "views": 1072
+      "views": 791
     }
   ]
 }
