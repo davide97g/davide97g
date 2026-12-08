@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:01:15.098Z",
+  "generatedAt": "2026-12-08T16:43:51.766Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,11 +7,11 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 101
+    "publicRepos": 99
   },
   "contributions": {
-    "total": 2108,
-    "commits": 2031,
+    "total": 2099,
+    "commits": 2023,
     "pullRequests": 12,
     "issues": 3,
     "weeks": [
@@ -270,7 +270,7 @@
         },
         {
           "date": "2026-02-04",
-          "count": 5
+          "count": 6
         },
         {
           "date": "2026-02-05",
@@ -1560,11 +1560,11 @@
         },
         {
           "date": "2026-12-02",
-          "count": 67
+          "count": 58
         },
         {
           "date": "2026-12-03",
-          "count": 47
+          "count": 39
         },
         {
           "date": "2026-12-04",
@@ -1583,11 +1583,31 @@
         {
           "date": "2026-12-07",
           "count": 2
+        },
+        {
+          "date": "2026-12-08",
+          "count": 7
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "primo-al-mare",
+      "description": "Battle royale di torrenti: 80 corsi d'acqua, il primo al mare vince. Three.js + Bun, online multiplayer.",
+      "url": "https://github.com/davide97g/primo-al-mare",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-08T16:36:36Z"
+    },
+    {
+      "name": "rinascita",
+      "description": null,
+      "url": "https://github.com/davide97g/rinascita",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-08T11:19:53Z"
+    },
     {
       "name": "girotondo",
       "description": "Girotondo: schiva gli anelli intorno all'esagono che gira",
@@ -1619,42 +1639,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-06T12:57:38Z"
-    },
-    {
-      "name": "furia-olimpo",
-      "description": "Furia dell'Olimpo: arena fighter 3D in volo con gli dei greci (Godot 4)",
-      "url": "https://github.com/davide97g/furia-olimpo",
-      "language": "GDScript",
-      "stars": 0,
-      "pushedAt": "2026-12-06T12:13:41Z"
-    },
-    {
-      "name": "primo-al-mare",
-      "description": "Battle royale di torrenti: 80 corsi d'acqua, il primo al mare vince. Three.js + Bun, online multiplayer.",
-      "url": "https://github.com/davide97g/primo-al-mare",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-06T12:12:43Z"
     }
   ],
   "videos": [
     {
+      "id": "3xXBWl3yi0Q",
+      "title": "I migliori giocatori della prima settimana · Giorno 8/31",
+      "published": "2026-12-08T09:25:30+00:00",
+      "views": 565
+    },
+    {
       "id": "VX_NhzyW6_M",
       "title": "Ho rifatto Learn to Fly in 2 ore e 45 con Claude · Giorno 7/31",
       "published": "2026-12-07T09:15:10+00:00",
-      "views": 137
+      "views": 147
     },
     {
       "id": "v-JnMoggbRI",
       "title": "Ho rifatto Fruit Ninja con Claude, ma finisce in macedonia · Giorno 6/31",
       "published": "2026-12-06T08:30:26+00:00",
-      "views": 722
-    },
-    {
-      "id": "8KAanMjkelU",
-      "title": "Ho rifatto Plants vs Zombies con Claude (ma gli manca qualcosa) · Giorno 5/31",
-      "published": "2026-12-05T09:50:59+00:00",
-      "views": 791
+      "views": 738
     }
   ]
 }
