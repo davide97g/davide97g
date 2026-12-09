@@ -38,9 +38,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/label-channel-dark.svg"><img width="100%" src="assets/profile/label-channel-light.svg" alt="Channel — Latest uploads on @davideghi"></picture>
 
 <p>
-<a href="https://www.youtube.com/watch?v=3xXBWl3yi0Q"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="I migliori giocatori della prima settimana · Giorno 8/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=VX_NhzyW6_M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Ho rifatto Learn to Fly in 2 ore e 45 con Claude · Giorno 7/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=v-JnMoggbRI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Ho rifatto Fruit Ninja con Claude, ma finisce in macedonia · Giorno 6/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=QYn8Tc-TNfg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Reaction a TOMODACHI PUB: l'AI nei videogiochi è una cosa BELLA (e vi spiego perché)"></picture></a>
+<a href="https://www.youtube.com/watch?v=EMa5KhH0xjc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Creo giochi che non esistono: Primo al Mare"></picture></a>
+<a href="https://www.youtube.com/watch?v=fbOqA1ECef0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Ho rifatto Jetpack Joyride con Claude, ma manca qualcosa · Giorno 9/31"></picture></a>
 </p>
 
 <details>
@@ -71,4 +71,4 @@ The long version lives at **[davide97g.github.io/davide97g](https://davide97g.gi
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 8 Dec 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 9 Dec 2026"></picture>

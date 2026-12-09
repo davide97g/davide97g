@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:43:51.766Z",
+  "generatedAt": "2026-12-09T18:58:15.772Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,11 +7,11 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 99
+    "publicRepos": 100
   },
   "contributions": {
-    "total": 2099,
-    "commits": 2023,
+    "total": 2107,
+    "commits": 2032,
     "pullRequests": 12,
     "issues": 3,
     "weeks": [
@@ -270,7 +270,7 @@
         },
         {
           "date": "2026-02-04",
-          "count": 6
+          "count": 5
         },
         {
           "date": "2026-02-05",
@@ -282,7 +282,7 @@
         },
         {
           "date": "2026-02-07",
-          "count": 2
+          "count": 1
         }
       ],
       [
@@ -1587,11 +1587,31 @@
         {
           "date": "2026-12-08",
           "count": 7
+        },
+        {
+          "date": "2026-12-09",
+          "count": 10
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-09T16:05:04Z"
+    },
+    {
+      "name": "tavolata",
+      "description": "Giochi di gruppo online: Lupi, Infiltrato, Vietato. React + Hono + Postgres, real time.",
+      "url": "https://github.com/davide97g/tavolata",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-09T13:57:35Z"
+    },
     {
       "name": "primo-al-mare",
       "description": "Battle royale di torrenti: 80 corsi d'acqua, il primo al mare vince. Three.js + Bun, online multiplayer.",
@@ -1623,42 +1643,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-07T11:58:48Z"
-    },
-    {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-06T20:54:22Z"
-    },
-    {
-      "name": "chop-chop",
-      "description": "Chop Chop: arcade di tagli a tempo al banco della frutta (Three.js). Videogiochi della mia infanzia.",
-      "url": "https://github.com/davide97g/chop-chop",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-06T12:57:38Z"
     }
   ],
   "videos": [
     {
-      "id": "3xXBWl3yi0Q",
-      "title": "I migliori giocatori della prima settimana · Giorno 8/31",
-      "published": "2026-12-08T09:25:30+00:00",
-      "views": 565
+      "id": "QYn8Tc-TNfg",
+      "title": "Reaction a TOMODACHI PUB: l'AI nei videogiochi è una cosa BELLA (e vi spiego perché)",
+      "published": "2026-12-09T11:58:30+00:00",
+      "views": 0
     },
     {
-      "id": "VX_NhzyW6_M",
-      "title": "Ho rifatto Learn to Fly in 2 ore e 45 con Claude · Giorno 7/31",
-      "published": "2026-12-07T09:15:10+00:00",
-      "views": 147
+      "id": "EMa5KhH0xjc",
+      "title": "Creo giochi che non esistono: Primo al Mare",
+      "published": "2026-12-09T09:30:56+00:00",
+      "views": 320
     },
     {
-      "id": "v-JnMoggbRI",
-      "title": "Ho rifatto Fruit Ninja con Claude, ma finisce in macedonia · Giorno 6/31",
-      "published": "2026-12-06T08:30:26+00:00",
-      "views": 738
+      "id": "fbOqA1ECef0",
+      "title": "Ho rifatto Jetpack Joyride con Claude, ma manca qualcosa · Giorno 9/31",
+      "published": "2026-12-09T08:45:27+00:00",
+      "views": 95
     }
   ]
 }
