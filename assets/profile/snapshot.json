@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:58:15.772Z",
+  "generatedAt": "2026-12-10T20:53:51.539Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,11 +7,11 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 100
+    "publicRepos": 101
   },
   "contributions": {
-    "total": 2107,
-    "commits": 2032,
+    "total": 2116,
+    "commits": 2040,
     "pullRequests": 12,
     "issues": 3,
     "weeks": [
@@ -1590,12 +1590,32 @@
         },
         {
           "date": "2026-12-09",
-          "count": 10
+          "count": 11
+        },
+        {
+          "date": "2026-12-10",
+          "count": 8
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "ponte-stretto",
+      "description": null,
+      "url": "https://github.com/davide97g/ponte-stretto",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-10T16:04:43Z"
+    },
+    {
+      "name": "girotondo",
+      "description": "Girotondo: schiva gli anelli intorno all'esagono che gira",
+      "url": "https://github.com/davide97g/girotondo",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-10T14:38:32Z"
+    },
     {
       "name": "homelab",
       "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
@@ -1627,42 +1647,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-08T11:19:53Z"
-    },
-    {
-      "name": "girotondo",
-      "description": "Girotondo: schiva gli anelli intorno all'esagono che gira",
-      "url": "https://github.com/davide97g/girotondo",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-07T12:30:53Z"
-    },
-    {
-      "name": "totem-turbo",
-      "description": "Totem Turbo: endless flyer a un tasto con un totem chibi col razzo. Videogiochi della mia infanzia, dicembre 2026.",
-      "url": "https://github.com/davide97g/totem-turbo",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-07T11:58:48Z"
     }
   ],
   "videos": [
     {
+      "id": "4uWyA4G4IzA",
+      "title": "\"L'hai fatto con l'AI, paga più tasse\" Ok, ma allora i miliardari?",
+      "published": "2026-12-10T14:20:23+00:00",
+      "views": 256
+    },
+    {
       "id": "QYn8Tc-TNfg",
       "title": "Reaction a TOMODACHI PUB: l'AI nei videogiochi è una cosa BELLA (e vi spiego perché)",
-      "published": "2026-12-09T11:58:30+00:00",
-      "views": 0
+      "published": "2026-12-10T10:04:15+00:00",
+      "views": 118
     },
     {
-      "id": "EMa5KhH0xjc",
-      "title": "Creo giochi che non esistono: Primo al Mare",
-      "published": "2026-12-09T09:30:56+00:00",
-      "views": 320
-    },
-    {
-      "id": "fbOqA1ECef0",
-      "title": "Ho rifatto Jetpack Joyride con Claude, ma manca qualcosa · Giorno 9/31",
-      "published": "2026-12-09T08:45:27+00:00",
-      "views": 95
+      "id": "Fgnim1FmWm8",
+      "title": "Ho rifatto Super Hexagon: riuscite a superare il mio record? · Giorno 10/31",
+      "published": "2026-12-10T08:45:17+00:00",
+      "views": 38
     }
   ]
 }
