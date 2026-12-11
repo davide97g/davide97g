@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:53:51.539Z",
+  "generatedAt": "2026-12-11T21:58:38.005Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,11 +7,11 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 101
+    "publicRepos": 100
   },
   "contributions": {
-    "total": 2116,
-    "commits": 2040,
+    "total": 2134,
+    "commits": 2060,
     "pullRequests": 12,
     "issues": 3,
     "weeks": [
@@ -356,7 +356,7 @@
         },
         {
           "date": "2026-02-24",
-          "count": 2
+          "count": 1
         },
         {
           "date": "2026-02-25",
@@ -1556,11 +1556,11 @@
         },
         {
           "date": "2026-12-01",
-          "count": 66
+          "count": 63
         },
         {
           "date": "2026-12-02",
-          "count": 58
+          "count": 55
         },
         {
           "date": "2026-12-03",
@@ -1595,18 +1595,30 @@
         {
           "date": "2026-12-10",
           "count": 8
+        },
+        {
+          "date": "2026-12-11",
+          "count": 25
         }
       ]
     ]
   },
   "recent": [
     {
+      "name": "rinascita",
+      "description": null,
+      "url": "https://github.com/davide97g/rinascita",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-11T19:07:04Z"
+    },
+    {
       "name": "ponte-stretto",
       "description": null,
       "url": "https://github.com/davide97g/ponte-stretto",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-10T16:04:43Z"
+      "pushedAt": "2026-12-11T10:53:44Z"
     },
     {
       "name": "girotondo",
@@ -1639,34 +1651,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-08T16:36:36Z"
-    },
-    {
-      "name": "rinascita",
-      "description": null,
-      "url": "https://github.com/davide97g/rinascita",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-08T11:19:53Z"
     }
   ],
   "videos": [
     {
-      "id": "4uWyA4G4IzA",
-      "title": "\"L'hai fatto con l'AI, paga più tasse\" Ok, ma allora i miliardari?",
-      "published": "2026-12-10T14:20:23+00:00",
-      "views": 256
+      "id": "XHfn9ZwZ_a0",
+      "title": "L'AI nei videogiochi NON è il male: rispondo al Tomodachi PUB",
+      "published": "2026-12-11T11:00:05+00:00",
+      "views": 37
     },
     {
-      "id": "QYn8Tc-TNfg",
-      "title": "Reaction a TOMODACHI PUB: l'AI nei videogiochi è una cosa BELLA (e vi spiego perché)",
-      "published": "2026-12-10T10:04:15+00:00",
-      "views": 118
+      "id": "qPm2WHibrXk",
+      "title": "\"Ai tuoi giochi fatti con l'AI manca l'anima\" Hai ragione. Ma…",
+      "published": "2026-12-11T10:15:20+00:00",
+      "views": 104
     },
     {
-      "id": "Fgnim1FmWm8",
-      "title": "Ho rifatto Super Hexagon: riuscite a superare il mio record? · Giorno 10/31",
-      "published": "2026-12-10T08:45:17+00:00",
-      "views": 38
+      "id": "6Q4Bwtuuz8w",
+      "title": "L'AI ruba le immagini… e il codice no? L'ipocrisia che nessuno dice",
+      "published": "2026-12-11T09:30:25+00:00",
+      "views": 108
     }
   ]
 }

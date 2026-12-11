@@ -38,9 +38,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/label-channel-dark.svg"><img width="100%" src="assets/profile/label-channel-light.svg" alt="Channel — Latest uploads on @davideghi"></picture>
 
 <p>
-<a href="https://www.youtube.com/watch?v=4uWyA4G4IzA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt=""L'hai fatto con l'AI, paga più tasse" Ok, ma allora i miliardari?"></picture></a>
-<a href="https://www.youtube.com/watch?v=QYn8Tc-TNfg"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Reaction a TOMODACHI PUB: l'AI nei videogiochi è una cosa BELLA (e vi spiego perché)"></picture></a>
-<a href="https://www.youtube.com/watch?v=Fgnim1FmWm8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Ho rifatto Super Hexagon: riuscite a superare il mio record? · Giorno 10/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=XHfn9ZwZ_a0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="L'AI nei videogiochi NON è il male: rispondo al Tomodachi PUB"></picture></a>
+<a href="https://www.youtube.com/watch?v=qPm2WHibrXk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt=""Ai tuoi giochi fatti con l'AI manca l'anima" Hai ragione. Ma…"></picture></a>
+<a href="https://www.youtube.com/watch?v=6Q4Bwtuuz8w"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="L'AI ruba le immagini… e il codice no? L'ipocrisia che nessuno dice"></picture></a>
 </p>
 
 <details>
@@ -71,4 +71,4 @@ The long version lives at **[davide97g.github.io/davide97g](https://davide97g.gi
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 10 Dec 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 11 Dec 2026"></picture>
