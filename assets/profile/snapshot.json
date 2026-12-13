@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:44:50.694Z",
+  "generatedAt": "2026-12-13T19:56:57.072Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -15,36 +15,6 @@
     "pullRequests": 12,
     "issues": 3,
     "weeks": [
-      [
-        {
-          "date": "2025-12-07",
-          "count": 0
-        },
-        {
-          "date": "2025-12-08",
-          "count": 0
-        },
-        {
-          "date": "2025-12-09",
-          "count": 11
-        },
-        {
-          "date": "2025-12-10",
-          "count": 0
-        },
-        {
-          "date": "2025-12-11",
-          "count": 24
-        },
-        {
-          "date": "2025-12-12",
-          "count": 6
-        },
-        {
-          "date": "2025-12-13",
-          "count": 0
-        }
-      ],
       [
         {
           "date": "2025-12-14",
@@ -1604,6 +1574,12 @@
           "date": "2026-12-12",
           "count": 1
         }
+      ],
+      [
+        {
+          "date": "2026-12-13",
+          "count": 0
+        }
       ]
     ]
   },
@@ -1614,7 +1590,7 @@
       "url": "https://github.com/davide97g/homelab",
       "language": "Swift",
       "stars": 0,
-      "pushedAt": "2026-12-12T17:54:28Z"
+      "pushedAt": "2026-12-12T23:15:06Z"
     },
     {
       "name": "rinascita",
@@ -1659,22 +1635,22 @@
   ],
   "videos": [
     {
+      "id": "_CxeqJFpU1U",
+      "title": "Il gioco che non esisteva + l'app di Videogiochi · Giorno 13/31",
+      "published": "2026-12-13T11:53:02+00:00",
+      "views": 87
+    },
+    {
       "id": "xKU8LYXG3YQ",
       "title": "Ho rifatto Mario Kart in ufficio in meno di 2 ore con Claude · Giorno 12/31",
       "published": "2026-12-12T09:15:21+00:00",
-      "views": 1245
+      "views": 1254
     },
     {
       "id": "XHfn9ZwZ_a0",
       "title": "L'AI nei videogiochi NON è il male: rispondo al Tomodachi PUB",
       "published": "2026-12-11T11:00:05+00:00",
-      "views": 121
-    },
-    {
-      "id": "qPm2WHibrXk",
-      "title": "\"Ai tuoi giochi fatti con l'AI manca l'anima\" Hai ragione. Ma…",
-      "published": "2026-12-11T10:15:20+00:00",
-      "views": 117
+      "views": 189
     }
   ]
 }
