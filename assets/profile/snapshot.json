@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:56:57.072Z",
+  "generatedAt": "2026-12-14T22:40:57.534Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,9 +10,9 @@
     "publicRepos": 100
   },
   "contributions": {
-    "total": 2135,
-    "commits": 2061,
-    "pullRequests": 12,
+    "total": 2116,
+    "commits": 2044,
+    "pullRequests": 10,
     "issues": 3,
     "weeks": [
       [
@@ -326,7 +326,7 @@
         },
         {
           "date": "2026-02-24",
-          "count": 1
+          "count": 2
         },
         {
           "date": "2026-02-25",
@@ -1579,18 +1579,38 @@
         {
           "date": "2026-12-13",
           "count": 0
+        },
+        {
+          "date": "2026-12-14",
+          "count": 21
         }
       ]
     ]
   },
   "recent": [
     {
+      "name": "ponte-stretto",
+      "description": null,
+      "url": "https://github.com/davide97g/ponte-stretto",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-14T20:50:27Z"
+    },
+    {
       "name": "homelab",
       "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
       "url": "https://github.com/davide97g/homelab",
       "language": "Swift",
       "stars": 0,
-      "pushedAt": "2026-12-12T23:15:06Z"
+      "pushedAt": "2026-12-14T10:50:43Z"
+    },
+    {
+      "name": "davideghiotto",
+      "description": "Personal website",
+      "url": "https://github.com/davide97g/davideghiotto",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-14T10:18:52Z"
     },
     {
       "name": "rinascita",
@@ -1599,14 +1619,6 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-11T19:07:04Z"
-    },
-    {
-      "name": "ponte-stretto",
-      "description": null,
-      "url": "https://github.com/davide97g/ponte-stretto",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-11T10:53:44Z"
     },
     {
       "name": "girotondo",
@@ -1623,34 +1635,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-09T13:57:35Z"
-    },
-    {
-      "name": "primo-al-mare",
-      "description": "Battle royale di torrenti: 80 corsi d'acqua, il primo al mare vince. Three.js + Bun, online multiplayer.",
-      "url": "https://github.com/davide97g/primo-al-mare",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-08T16:36:36Z"
     }
   ],
   "videos": [
     {
+      "id": "WelSRXdLu0c",
+      "title": "Ho rifatto Slither.io con Claude · Giorno 14/31",
+      "published": "2026-12-14T08:15:30+00:00",
+      "views": 67
+    },
+    {
       "id": "_CxeqJFpU1U",
       "title": "Il gioco che non esisteva + l'app di Videogiochi · Giorno 13/31",
       "published": "2026-12-13T11:53:02+00:00",
-      "views": 87
+      "views": 98
     },
     {
       "id": "xKU8LYXG3YQ",
       "title": "Ho rifatto Mario Kart in ufficio in meno di 2 ore con Claude · Giorno 12/31",
       "published": "2026-12-12T09:15:21+00:00",
-      "views": 1254
-    },
-    {
-      "id": "XHfn9ZwZ_a0",
-      "title": "L'AI nei videogiochi NON è il male: rispondo al Tomodachi PUB",
-      "published": "2026-12-11T11:00:05+00:00",
-      "views": 189
+      "views": 1259
     }
   ]
 }
