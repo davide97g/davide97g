@@ -38,9 +38,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/label-channel-dark.svg"><img width="100%" src="assets/profile/label-channel-light.svg" alt="Channel — Latest uploads on @davideghi"></picture>
 
 <p>
-<a href="https://www.youtube.com/watch?v=8BVovuX2eAk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Ho costruito il Ponte sullo Stretto (con Salvini) · Giorno 15/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=WelSRXdLu0c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Ho rifatto Slither.io con Claude · Giorno 14/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=_CxeqJFpU1U"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Il gioco che non esisteva + l'app di Videogiochi · Giorno 13/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=iofCdhLdL_s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Savoiardi o pavesini? Ho trasformato il tiramisù in una guerra · Giorno 16/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=8BVovuX2eAk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Ho costruito il Ponte sullo Stretto (con Salvini) · Giorno 15/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=WelSRXdLu0c"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Ho rifatto Slither.io con Claude · Giorno 14/31"></picture></a>
 </p>
 
 <details>

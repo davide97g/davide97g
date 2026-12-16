@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:12:42.104Z",
+  "generatedAt": "2026-12-16T15:58:53.058Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -1647,22 +1647,22 @@
   ],
   "videos": [
     {
+      "id": "iofCdhLdL_s",
+      "title": "Savoiardi o pavesini? Ho trasformato il tiramisù in una guerra · Giorno 16/31",
+      "published": "2026-12-16T09:00:29+00:00",
+      "views": 409
+    },
+    {
       "id": "8BVovuX2eAk",
       "title": "Ho costruito il Ponte sullo Stretto (con Salvini) · Giorno 15/31",
       "published": "2026-12-15T09:45:24+00:00",
-      "views": 50
+      "views": 57
     },
     {
       "id": "WelSRXdLu0c",
       "title": "Ho rifatto Slither.io con Claude · Giorno 14/31",
       "published": "2026-12-14T08:15:30+00:00",
-      "views": 74
-    },
-    {
-      "id": "_CxeqJFpU1U",
-      "title": "Il gioco che non esisteva + l'app di Videogiochi · Giorno 13/31",
-      "published": "2026-12-13T11:53:02+00:00",
-      "views": 101
+      "views": 75
     }
   ]
 }

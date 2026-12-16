@@ -259,7 +259,7 @@ text{font-family:"Geist",ui-sans-serif,system-ui,sans-serif;font-kerning:normal}
 <rect x="572" y="229" width="3" height="30" rx="1.5" fill="#262626"/>
 <text x="586" y="243" font-size="14" font-weight="500" fill="#fafafa" class="">davideghiotto</text>
 <text x="586" y="259" font-size="11.5" font-weight="400" fill="#a1a1a1" class="">TypeScript</text>
-<rect x="773.3" y="232" width="72.7" height="22" rx="11" fill="#202020" stroke="#2e2e2e"/>
-<text x="809.65" y="247" font-size="10.5" font-weight="400" fill="#fafafa" text-anchor="middle" class="m">yesterday</text>
+<rect x="792.2" y="232" width="53.800000000000004" height="22" rx="11" fill="#202020" stroke="#2e2e2e"/>
+<text x="819.1" y="247" font-size="10.5" font-weight="400" fill="#fafafa" text-anchor="middle" class="m">2d ago</text>
 </g>
 </svg>
