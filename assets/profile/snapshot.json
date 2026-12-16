@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:40:57.534Z",
+  "generatedAt": "2026-12-16T01:12:42.104Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,11 +7,11 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 100
+    "publicRepos": 101
   },
   "contributions": {
-    "total": 2116,
-    "commits": 2044,
+    "total": 2124,
+    "commits": 2052,
     "pullRequests": 10,
     "issues": 3,
     "weeks": [
@@ -326,7 +326,7 @@
         },
         {
           "date": "2026-02-24",
-          "count": 2
+          "count": 1
         },
         {
           "date": "2026-02-25",
@@ -1560,11 +1560,11 @@
         },
         {
           "date": "2026-12-09",
-          "count": 11
+          "count": 12
         },
         {
           "date": "2026-12-10",
-          "count": 8
+          "count": 10
         },
         {
           "date": "2026-12-11",
@@ -1583,11 +1583,35 @@
         {
           "date": "2026-12-14",
           "count": 21
+        },
+        {
+          "date": "2026-12-15",
+          "count": 6
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-15T21:49:22Z"
+    },
+    {
+      "name": "torre-tiramisu",
+      "description": "Torre di Tiramisù: impila strati di tiramisù. Guerra savoiardi contro pavesini. Giorno 16 dei videogiochi di dicembre.",
+      "url": "https://github.com/davide97g/torre-tiramisu",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-15T19:33:44Z"
+    },
     {
       "name": "ponte-stretto",
       "description": null,
@@ -1595,14 +1619,6 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-14T20:50:27Z"
-    },
-    {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-14T10:50:43Z"
     },
     {
       "name": "davideghiotto",
@@ -1627,34 +1643,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-10T14:38:32Z"
-    },
-    {
-      "name": "tavolata",
-      "description": "Giochi di gruppo online: Lupi, Infiltrato, Vietato. React + Hono + Postgres, real time.",
-      "url": "https://github.com/davide97g/tavolata",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-09T13:57:35Z"
     }
   ],
   "videos": [
     {
+      "id": "8BVovuX2eAk",
+      "title": "Ho costruito il Ponte sullo Stretto (con Salvini) · Giorno 15/31",
+      "published": "2026-12-15T09:45:24+00:00",
+      "views": 50
+    },
+    {
       "id": "WelSRXdLu0c",
       "title": "Ho rifatto Slither.io con Claude · Giorno 14/31",
       "published": "2026-12-14T08:15:30+00:00",
-      "views": 67
+      "views": 74
     },
     {
       "id": "_CxeqJFpU1U",
       "title": "Il gioco che non esisteva + l'app di Videogiochi · Giorno 13/31",
       "published": "2026-12-13T11:53:02+00:00",
-      "views": 98
-    },
-    {
-      "id": "xKU8LYXG3YQ",
-      "title": "Ho rifatto Mario Kart in ufficio in meno di 2 ore con Claude · Giorno 12/31",
-      "published": "2026-12-12T09:15:21+00:00",
-      "views": 1259
+      "views": 101
     }
   ]
 }
