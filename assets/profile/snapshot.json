@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T15:58:53.058Z",
+  "generatedAt": "2026-12-17T11:41:43.892Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -7,11 +7,11 @@
     "createdAt": "2018-11-29T12:21:46Z",
     "followers": 8,
     "following": 7,
-    "publicRepos": 101
+    "publicRepos": 102
   },
   "contributions": {
-    "total": 2124,
-    "commits": 2052,
+    "total": 2129,
+    "commits": 2056,
     "pullRequests": 10,
     "issues": 3,
     "weeks": [
@@ -1556,7 +1556,7 @@
         },
         {
           "date": "2026-12-08",
-          "count": 7
+          "count": 8
         },
         {
           "date": "2026-12-09",
@@ -1590,12 +1590,32 @@
         },
         {
           "date": "2026-12-16",
-          "count": 0
+          "count": 1
+        },
+        {
+          "date": "2026-12-17",
+          "count": 3
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "sbrava",
+      "description": "Strava-like iOS app with hands-free GPS tracking and OSM map matching",
+      "url": "https://github.com/davide97g/sbrava",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-17T10:58:16Z"
+    },
+    {
+      "name": "doomsday-surfers",
+      "description": "An endless runner where you die if you stop doomscrolling.",
+      "url": "https://github.com/davide97g/doomsday-surfers",
+      "language": "Python",
+      "stars": 0,
+      "pushedAt": "2026-12-16T21:09:20Z"
+    },
     {
       "name": "homelab",
       "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
@@ -1627,42 +1647,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-14T10:18:52Z"
-    },
-    {
-      "name": "rinascita",
-      "description": null,
-      "url": "https://github.com/davide97g/rinascita",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-11T19:07:04Z"
-    },
-    {
-      "name": "girotondo",
-      "description": "Girotondo: schiva gli anelli intorno all'esagono che gira",
-      "url": "https://github.com/davide97g/girotondo",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-10T14:38:32Z"
     }
   ],
   "videos": [
     {
+      "id": "oepNH6mPRHE",
+      "title": "Ho fatto un gioco dove muori se smetti di scrollare · Giorno 17/31",
+      "published": "2026-12-17T10:15:20+00:00",
+      "views": 286
+    },
+    {
       "id": "iofCdhLdL_s",
       "title": "Savoiardi o pavesini? Ho trasformato il tiramisù in una guerra · Giorno 16/31",
       "published": "2026-12-16T09:00:29+00:00",
-      "views": 409
+      "views": 425
     },
     {
       "id": "8BVovuX2eAk",
       "title": "Ho costruito il Ponte sullo Stretto (con Salvini) · Giorno 15/31",
       "published": "2026-12-15T09:45:24+00:00",
-      "views": 57
-    },
-    {
-      "id": "WelSRXdLu0c",
-      "title": "Ho rifatto Slither.io con Claude · Giorno 14/31",
-      "published": "2026-12-14T08:15:30+00:00",
-      "views": 75
+      "views": 62
     }
   ]
 }
