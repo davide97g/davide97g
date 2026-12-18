@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T11:41:43.892Z",
+  "generatedAt": "2026-12-18T11:20:02.615Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 102
   },
   "contributions": {
-    "total": 2129,
-    "commits": 2056,
+    "total": 2134,
+    "commits": 2061,
     "pullRequests": 10,
     "issues": 3,
     "weeks": [
@@ -1595,6 +1595,10 @@
         {
           "date": "2026-12-17",
           "count": 3
+        },
+        {
+          "date": "2026-12-18",
+          "count": 5
         }
       ]
     ]
@@ -1606,7 +1610,15 @@
       "url": "https://github.com/davide97g/sbrava",
       "language": "Swift",
       "stars": 0,
-      "pushedAt": "2026-12-17T10:58:16Z"
+      "pushedAt": "2026-12-18T10:12:50Z"
+    },
+    {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-18T08:58:27Z"
     },
     {
       "name": "doomsday-surfers",
@@ -1615,14 +1627,6 @@
       "language": "Python",
       "stars": 0,
       "pushedAt": "2026-12-16T21:09:20Z"
-    },
-    {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-15T21:49:22Z"
     },
     {
       "name": "torre-tiramisu",
@@ -1651,22 +1655,22 @@
   ],
   "videos": [
     {
+      "id": "C1Fj1ckpHcc",
+      "title": "Mia nonna mi ha distrutto al mio videogioco #shorts",
+      "published": "2026-12-18T10:00:06+00:00",
+      "views": 475
+    },
+    {
       "id": "oepNH6mPRHE",
       "title": "Ho fatto un gioco dove muori se smetti di scrollare · Giorno 17/31",
       "published": "2026-12-17T10:15:20+00:00",
-      "views": 286
+      "views": 801
     },
     {
       "id": "iofCdhLdL_s",
       "title": "Savoiardi o pavesini? Ho trasformato il tiramisù in una guerra · Giorno 16/31",
       "published": "2026-12-16T09:00:29+00:00",
-      "views": 425
-    },
-    {
-      "id": "8BVovuX2eAk",
-      "title": "Ho costruito il Ponte sullo Stretto (con Salvini) · Giorno 15/31",
-      "published": "2026-12-15T09:45:24+00:00",
-      "views": 62
+      "views": 442
     }
   ]
 }

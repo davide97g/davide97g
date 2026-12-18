@@ -38,9 +38,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/label-channel-dark.svg"><img width="100%" src="assets/profile/label-channel-light.svg" alt="Channel — Latest uploads on @davideghi"></picture>
 
 <p>
-<a href="https://www.youtube.com/watch?v=oepNH6mPRHE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Ho fatto un gioco dove muori se smetti di scrollare · Giorno 17/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=iofCdhLdL_s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Savoiardi o pavesini? Ho trasformato il tiramisù in una guerra · Giorno 16/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=8BVovuX2eAk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Ho costruito il Ponte sullo Stretto (con Salvini) · Giorno 15/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=C1Fj1ckpHcc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Mia nonna mi ha distrutto al mio videogioco #shorts"></picture></a>
+<a href="https://www.youtube.com/watch?v=oepNH6mPRHE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Ho fatto un gioco dove muori se smetti di scrollare · Giorno 17/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=iofCdhLdL_s"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Savoiardi o pavesini? Ho trasformato il tiramisù in una guerra · Giorno 16/31"></picture></a>
 </p>
 
 <details>
@@ -71,4 +71,4 @@ The long version lives at **[davide97g.github.io/davide97g](https://davide97g.gi
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 17 Dec 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 18 Dec 2026"></picture>
