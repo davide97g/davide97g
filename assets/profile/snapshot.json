@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:20:02.615Z",
+  "generatedAt": "2026-12-19T10:46:57.508Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 102
   },
   "contributions": {
-    "total": 2134,
-    "commits": 2061,
+    "total": 2137,
+    "commits": 2064,
     "pullRequests": 10,
     "issues": 3,
     "weeks": [
@@ -1598,12 +1598,24 @@
         },
         {
           "date": "2026-12-18",
-          "count": 5
+          "count": 7
+        },
+        {
+          "date": "2026-12-19",
+          "count": 1
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-19T10:28:01Z"
+    },
     {
       "name": "sbrava",
       "description": "Strava-like iOS app with hands-free GPS tracking and OSM map matching",
@@ -1611,14 +1623,6 @@
       "language": "Swift",
       "stars": 0,
       "pushedAt": "2026-12-18T10:12:50Z"
-    },
-    {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-18T08:58:27Z"
     },
     {
       "name": "doomsday-surfers",
@@ -1655,22 +1659,22 @@
   ],
   "videos": [
     {
+      "id": "6XSAAbbZhoM",
+      "title": "Better call Claude: creo un gioco da zero in chiamata con Claude Voice senza tagli",
+      "published": "2026-12-18T18:21:38+00:00",
+      "views": 149
+    },
+    {
       "id": "C1Fj1ckpHcc",
       "title": "Mia nonna mi ha distrutto al mio videogioco #shorts",
       "published": "2026-12-18T10:00:06+00:00",
-      "views": 475
+      "views": 1182
     },
     {
       "id": "oepNH6mPRHE",
       "title": "Ho fatto un gioco dove muori se smetti di scrollare · Giorno 17/31",
       "published": "2026-12-17T10:15:20+00:00",
-      "views": 801
-    },
-    {
-      "id": "iofCdhLdL_s",
-      "title": "Savoiardi o pavesini? Ho trasformato il tiramisù in una guerra · Giorno 16/31",
-      "published": "2026-12-16T09:00:29+00:00",
-      "views": 442
+      "views": 992
     }
   ]
 }
