@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T10:46:57.508Z",
+  "generatedAt": "2026-12-20T10:50:54.072Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,41 +10,11 @@
     "publicRepos": 102
   },
   "contributions": {
-    "total": 2137,
-    "commits": 2064,
+    "total": 2144,
+    "commits": 2071,
     "pullRequests": 10,
     "issues": 3,
     "weeks": [
-      [
-        {
-          "date": "2025-12-14",
-          "count": 0
-        },
-        {
-          "date": "2025-12-15",
-          "count": 6
-        },
-        {
-          "date": "2025-12-16",
-          "count": 13
-        },
-        {
-          "date": "2025-12-17",
-          "count": 0
-        },
-        {
-          "date": "2025-12-18",
-          "count": 0
-        },
-        {
-          "date": "2025-12-19",
-          "count": 0
-        },
-        {
-          "date": "2025-12-20",
-          "count": 0
-        }
-      ],
       [
         {
           "date": "2025-12-21",
@@ -1602,12 +1572,26 @@
         },
         {
           "date": "2026-12-19",
-          "count": 1
+          "count": 8
+        }
+      ],
+      [
+        {
+          "date": "2026-12-20",
+          "count": 0
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "finance-davide-ghiotto",
+      "description": null,
+      "url": "https://github.com/davide97g/finance-davide-ghiotto",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-19T22:35:25Z"
+    },
     {
       "name": "homelab",
       "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
@@ -1647,34 +1631,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-14T20:50:27Z"
-    },
-    {
-      "name": "davideghiotto",
-      "description": "Personal website",
-      "url": "https://github.com/davide97g/davideghiotto",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-14T10:18:52Z"
     }
   ],
   "videos": [
     {
+      "id": "SU0qaxBDn1g",
+      "title": "Fate un caffè al dev Ho fatto un gioco per svegliarlo · Giorno 19/31",
+      "published": "2026-12-19T12:01:04+00:00",
+      "views": 16
+    },
+    {
       "id": "6XSAAbbZhoM",
       "title": "Better call Claude: creo un gioco da zero in chiamata con Claude Voice senza tagli",
       "published": "2026-12-18T18:21:38+00:00",
-      "views": 149
+      "views": 1150
     },
     {
       "id": "C1Fj1ckpHcc",
       "title": "Mia nonna mi ha distrutto al mio videogioco #shorts",
       "published": "2026-12-18T10:00:06+00:00",
-      "views": 1182
-    },
-    {
-      "id": "oepNH6mPRHE",
-      "title": "Ho fatto un gioco dove muori se smetti di scrollare · Giorno 17/31",
-      "published": "2026-12-17T10:15:20+00:00",
-      "views": 992
+      "views": 1294
     }
   ]
 }
