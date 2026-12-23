@@ -38,9 +38,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/label-channel-dark.svg"><img width="100%" src="assets/profile/label-channel-light.svg" alt="Channel — Latest uploads on @davideghi"></picture>
 
 <p>
-<a href="https://www.youtube.com/watch?v=AgVU-2KJJyw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Si stappa: oggi il tappo sei tu Ho fatto il gioco · Giorno 22/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=Gt-asdPkIrU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Sono felice di annunciare… che sono CTO Ho fatto il gioco · Giorno 21/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=jEmVz86KFIE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Un topolino sotto sfratto Ho fatto il gioco · Giorno 20/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=wWIBsVi1nr8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Porto la nonna in Vespa di notte Ho fatto il gioco · Giorno 23/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=pEDkOIM7q2M"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Dune 3: The Emperor | Tribute Animation (three.js web browser)"></picture></a>
+<a href="https://www.youtube.com/watch?v=AgVU-2KJJyw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Si stappa: oggi il tappo sei tu Ho fatto il gioco · Giorno 22/31"></picture></a>
 </p>
 
 <details>
@@ -71,4 +71,4 @@ The long version lives at **[davide97g.github.io/davide97g](https://davide97g.gi
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 22 Dec 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 23 Dec 2026"></picture>

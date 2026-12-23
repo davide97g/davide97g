@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:42:45.707Z",
+  "generatedAt": "2026-12-23T12:19:47.279Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 103
   },
   "contributions": {
-    "total": 2155,
-    "commits": 2084,
+    "total": 2164,
+    "commits": 2094,
     "pullRequests": 9,
     "issues": 3,
     "weeks": [
@@ -360,7 +360,7 @@
         },
         {
           "date": "2026-03-11",
-          "count": 4
+          "count": 3
         },
         {
           "date": "2026-03-12",
@@ -1534,7 +1534,7 @@
         },
         {
           "date": "2026-12-10",
-          "count": 10
+          "count": 11
         },
         {
           "date": "2026-12-11",
@@ -1586,51 +1586,23 @@
         },
         {
           "date": "2026-12-22",
-          "count": 0
+          "count": 8
+        },
+        {
+          "date": "2026-12-23",
+          "count": 1
         }
       ]
     ]
   },
   "recent": [
     {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-21T13:40:05Z"
-    },
-    {
-      "name": "yt-thumb-gen",
-      "description": null,
-      "url": "https://github.com/davide97g/yt-thumb-gen",
+      "name": "puntina",
+      "description": "Puntina: gira la puntina intorno al perno e schiva tutto",
+      "url": "https://github.com/davide97g/puntina",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-21T13:22:08Z"
-    },
-    {
-      "name": "doomsday-surfers",
-      "description": "An endless runner where you die if you stop doomscrolling.",
-      "url": "https://github.com/davide97g/doomsday-surfers",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-21T13:22:04Z"
-    },
-    {
-      "name": "riddle",
-      "description": null,
-      "url": "https://github.com/davide97g/riddle",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-21T13:22:02Z"
-    },
-    {
-      "name": "keybordy",
-      "description": "ESP32 DevKit keyboard: 8 MX switches on jumpers, rotary later, with a fully local Velxio simulator",
-      "url": "https://github.com/davide97g/keybordy",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-21T13:21:50Z"
+      "pushedAt": "2026-12-22T23:37:46Z"
     },
     {
       "name": "finance-davide-ghiotto",
@@ -1638,27 +1610,59 @@
       "url": "https://github.com/davide97g/finance-davide-ghiotto",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-21T13:21:43Z"
+      "pushedAt": "2026-12-22T15:09:50Z"
+    },
+    {
+      "name": "yt-thumb-gen",
+      "description": null,
+      "url": "https://github.com/davide97g/yt-thumb-gen",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-22T15:05:51Z"
+    },
+    {
+      "name": "calorico",
+      "description": "Contacalorie e diario di macronutrienti in italiano, costruito attorno ai prodotti dei supermercati italiani. React + Fastify + Postgres, PWA installabile, AGPL-3.0.",
+      "url": "https://github.com/davide97g/calorico",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-22T15:03:03Z"
+    },
+    {
+      "name": "tavolata",
+      "description": "Giochi di gruppo online: Lupi, Infiltrato, Vietato. React + Hono + Postgres, real time.",
+      "url": "https://github.com/davide97g/tavolata",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-22T15:01:27Z"
+    },
+    {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-22T14:58:27Z"
     }
   ],
   "videos": [
     {
+      "id": "wWIBsVi1nr8",
+      "title": "Porto la nonna in Vespa di notte Ho fatto il gioco · Giorno 23/31",
+      "published": "2026-12-23T12:15:14+00:00",
+      "views": 42
+    },
+    {
+      "id": "pEDkOIM7q2M",
+      "title": "Dune 3: The Emperor | Tribute Animation (three.js web browser)",
+      "published": "2026-12-22T16:24:42+00:00",
+      "views": 300
+    },
+    {
       "id": "AgVU-2KJJyw",
       "title": "Si stappa: oggi il tappo sei tu Ho fatto il gioco · Giorno 22/31",
       "published": "2026-12-22T10:00:22+00:00",
-      "views": 463
-    },
-    {
-      "id": "Gt-asdPkIrU",
-      "title": "Sono felice di annunciare… che sono CTO Ho fatto il gioco · Giorno 21/31",
-      "published": "2026-12-21T11:15:12+00:00",
-      "views": 843
-    },
-    {
-      "id": "jEmVz86KFIE",
-      "title": "Un topolino sotto sfratto Ho fatto il gioco · Giorno 20/31",
-      "published": "2026-12-20T11:26:12+00:00",
-      "views": 1210
+      "views": 929
     }
   ]
 }
