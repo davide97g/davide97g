@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T12:19:47.279Z",
+  "generatedAt": "2026-12-24T12:28:45.605Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 103
   },
   "contributions": {
-    "total": 2164,
-    "commits": 2094,
+    "total": 2165,
+    "commits": 2095,
     "pullRequests": 9,
     "issues": 3,
     "weeks": [
@@ -1590,12 +1590,24 @@
         },
         {
           "date": "2026-12-23",
-          "count": 1
+          "count": 2
+        },
+        {
+          "date": "2026-12-24",
+          "count": 0
         }
       ]
     ]
   },
   "recent": [
+    {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-23T18:15:20Z"
+    },
     {
       "name": "puntina",
       "description": "Puntina: gira la puntina intorno al perno e schiva tutto",
@@ -1635,34 +1647,26 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-22T15:01:27Z"
-    },
-    {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-22T14:58:27Z"
     }
   ],
   "videos": [
     {
+      "id": "UH6_VkBBhrU",
+      "title": "10.000 partite ai miei videogiochi: Sfiga un gioco al giorno a Dicembre",
+      "published": "2026-12-24T10:22:26+00:00",
+      "views": 733
+    },
+    {
       "id": "wWIBsVi1nr8",
       "title": "Porto la nonna in Vespa di notte Ho fatto il gioco · Giorno 23/31",
       "published": "2026-12-23T12:15:14+00:00",
-      "views": 42
+      "views": 836
     },
     {
       "id": "pEDkOIM7q2M",
       "title": "Dune 3: The Emperor | Tribute Animation (three.js web browser)",
       "published": "2026-12-22T16:24:42+00:00",
-      "views": 300
-    },
-    {
-      "id": "AgVU-2KJJyw",
-      "title": "Si stappa: oggi il tappo sei tu Ho fatto il gioco · Giorno 22/31",
-      "published": "2026-12-22T10:00:22+00:00",
-      "views": 929
+      "views": 820
     }
   ]
 }
