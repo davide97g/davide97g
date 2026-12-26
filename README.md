@@ -38,9 +38,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/label-channel-dark.svg"><img width="100%" src="assets/profile/label-channel-light.svg" alt="Channel — Latest uploads on @davideghi"></picture>
 
 <p>
-<a href="https://www.youtube.com/watch?v=r8aA_dwx5oQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Panettone o pandoro? Si decide in diretta Ho fatto il gioco · Giorno 25/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=l4-4GXZqQyc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Ho detto a Claude «fai tu» e sono andato a farmi un caffè · Giorno 24/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=UH6_VkBBhrU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="10.000 partite ai miei videogiochi: Sfiga un gioco al giorno a Dicembre"></picture></a>
+<a href="https://www.youtube.com/watch?v=72Kl8__ChWE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Due ricotte fanno una burrata Ho fatto il gioco · Giorno 26/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=r8aA_dwx5oQ"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Panettone o pandoro? Si decide in diretta Ho fatto il gioco · Giorno 25/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=l4-4GXZqQyc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Ho detto a Claude «fai tu» e sono andato a farmi un caffè · Giorno 24/31"></picture></a>
 </p>
 
 <details>
@@ -71,4 +71,4 @@ The long version lives at **[davide97g.github.io/davide97g](https://davide97g.gi
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 25 Dec 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 26 Dec 2026"></picture>
