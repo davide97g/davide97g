@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:41:45.501Z",
+  "generatedAt": "2026-12-27T11:48:32.052Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -15,36 +15,6 @@
     "pullRequests": 9,
     "issues": 3,
     "weeks": [
-      [
-        {
-          "date": "2025-12-21",
-          "count": 0
-        },
-        {
-          "date": "2025-12-22",
-          "count": 10
-        },
-        {
-          "date": "2025-12-23",
-          "count": 12
-        },
-        {
-          "date": "2025-12-24",
-          "count": 3
-        },
-        {
-          "date": "2025-12-25",
-          "count": 0
-        },
-        {
-          "date": "2025-12-26",
-          "count": 0
-        },
-        {
-          "date": "2025-12-27",
-          "count": 0
-        }
-      ],
       [
         {
           "date": "2025-12-28",
@@ -1604,6 +1574,12 @@
           "date": "2026-12-26",
           "count": 0
         }
+      ],
+      [
+        {
+          "date": "2026-12-27",
+          "count": 0
+        }
       ]
     ]
   },
@@ -1614,7 +1590,7 @@
       "url": "https://github.com/davide97g/homelab",
       "language": "Swift",
       "stars": 0,
-      "pushedAt": "2026-12-26T00:06:37Z"
+      "pushedAt": "2026-12-27T11:09:41Z"
     },
     {
       "name": "puntina",
@@ -1659,22 +1635,22 @@
   ],
   "videos": [
     {
+      "id": "BLV8lXCVRFo",
+      "title": "Il canestro è sul balcone Ho fatto il gioco · Giorno 27/31",
+      "published": "2026-12-27T10:45:20+00:00",
+      "views": 492
+    },
+    {
+      "id": "yYzK6yNsHt4",
+      "title": "Mirage | Teaser Trailer 4k",
+      "published": "2026-12-26T15:00:27+00:00",
+      "views": 105
+    },
+    {
       "id": "72Kl8__ChWE",
       "title": "Due ricotte fanno una burrata Ho fatto il gioco · Giorno 26/31",
       "published": "2026-12-26T11:00:17+00:00",
-      "views": 368
-    },
-    {
-      "id": "r8aA_dwx5oQ",
-      "title": "Panettone o pandoro? Si decide in diretta Ho fatto il gioco · Giorno 25/31",
-      "published": "2026-12-25T12:00:02+00:00",
-      "views": 365
-    },
-    {
-      "id": "l4-4GXZqQyc",
-      "title": "Ho detto a Claude «fai tu» e sono andato a farmi un caffè · Giorno 24/31",
-      "published": "2026-12-24T12:30:21+00:00",
-      "views": 643
+      "views": 855
     }
   ]
 }
