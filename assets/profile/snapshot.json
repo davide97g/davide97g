@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:48:32.052Z",
+  "generatedAt": "2026-12-28T14:19:18.846Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 103
   },
   "contributions": {
-    "total": 2165,
-    "commits": 2095,
+    "total": 2140,
+    "commits": 2070,
     "pullRequests": 9,
     "issues": 3,
     "weeks": [
@@ -1579,6 +1579,10 @@
         {
           "date": "2026-12-27",
           "count": 0
+        },
+        {
+          "date": "2026-12-28",
+          "count": 0
         }
       ]
     ]
@@ -1635,22 +1639,22 @@
   ],
   "videos": [
     {
+      "id": "kw5cdn3GD_8",
+      "title": "Chiede l'ananas sulla pizza? FUORI! Ho fatto il gioco · Giorno 28/31",
+      "published": "2026-12-28T11:15:07+00:00",
+      "views": 701
+    },
+    {
       "id": "BLV8lXCVRFo",
       "title": "Il canestro è sul balcone Ho fatto il gioco · Giorno 27/31",
       "published": "2026-12-27T10:45:20+00:00",
-      "views": 492
+      "views": 988
     },
     {
       "id": "yYzK6yNsHt4",
       "title": "Mirage | Teaser Trailer 4k",
       "published": "2026-12-26T15:00:27+00:00",
-      "views": 105
-    },
-    {
-      "id": "72Kl8__ChWE",
-      "title": "Due ricotte fanno una burrata Ho fatto il gioco · Giorno 26/31",
-      "published": "2026-12-26T11:00:17+00:00",
-      "views": 855
+      "views": 151
     }
   ]
 }
