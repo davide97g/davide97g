@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:19:18.846Z",
+  "generatedAt": "2026-12-29T13:32:46.945Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 103
   },
   "contributions": {
-    "total": 2140,
-    "commits": 2070,
+    "total": 2160,
+    "commits": 2090,
     "pullRequests": 9,
     "issues": 3,
     "weeks": [
@@ -1583,6 +1583,10 @@
         {
           "date": "2026-12-28",
           "count": 0
+        },
+        {
+          "date": "2026-12-29",
+          "count": 20
         }
       ]
     ]
@@ -1594,15 +1598,7 @@
       "url": "https://github.com/davide97g/homelab",
       "language": "Swift",
       "stars": 0,
-      "pushedAt": "2026-12-27T11:09:41Z"
-    },
-    {
-      "name": "puntina",
-      "description": "Puntina: gira la puntina intorno al perno e schiva tutto",
-      "url": "https://github.com/davide97g/puntina",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-22T23:37:46Z"
+      "pushedAt": "2026-12-29T13:18:03Z"
     },
     {
       "name": "finance-davide-ghiotto",
@@ -1610,51 +1606,59 @@
       "url": "https://github.com/davide97g/finance-davide-ghiotto",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-22T15:09:50Z"
+      "pushedAt": "2026-12-29T03:54:36Z"
     },
     {
-      "name": "yt-thumb-gen",
+      "name": "davideghiotto",
+      "description": "Personal website",
+      "url": "https://github.com/davide97g/davideghiotto",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-29T03:54:12Z"
+    },
+    {
+      "name": "autocratico",
+      "description": "Local register for Italian bureaucracy: deadlines, cases and a Claude Code chat. Data stays on your machine.",
+      "url": "https://github.com/davide97g/autocratico",
+      "language": "TypeScript",
+      "stars": 4,
+      "pushedAt": "2026-12-28T23:12:01Z"
+    },
+    {
+      "name": "keybordy",
+      "description": "ESP32 DevKit keyboard: 8 MX switches on jumpers, rotary later, with a fully local Velxio simulator",
+      "url": "https://github.com/davide97g/keybordy",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2026-12-28T23:11:59Z"
+    },
+    {
+      "name": "riddle",
       "description": null,
-      "url": "https://github.com/davide97g/yt-thumb-gen",
-      "language": "TypeScript",
+      "url": "https://github.com/davide97g/riddle",
+      "language": "Python",
       "stars": 0,
-      "pushedAt": "2026-12-22T15:05:51Z"
-    },
-    {
-      "name": "calorico",
-      "description": "Contacalorie e diario di macronutrienti in italiano, costruito attorno ai prodotti dei supermercati italiani. React + Fastify + Postgres, PWA installabile, AGPL-3.0.",
-      "url": "https://github.com/davide97g/calorico",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-22T15:03:03Z"
-    },
-    {
-      "name": "tavolata",
-      "description": "Giochi di gruppo online: Lupi, Infiltrato, Vietato. React + Hono + Postgres, real time.",
-      "url": "https://github.com/davide97g/tavolata",
-      "language": "TypeScript",
-      "stars": 0,
-      "pushedAt": "2026-12-22T15:01:27Z"
+      "pushedAt": "2026-12-28T23:11:59Z"
     }
   ],
   "videos": [
     {
+      "id": "hwz9R81GKgI",
+      "title": "Hai tempo per uno spritz? Ho fatto il gioco · Giorno 29/31",
+      "published": "2026-12-29T10:45:02+00:00",
+      "views": 503
+    },
+    {
       "id": "kw5cdn3GD_8",
       "title": "Chiede l'ananas sulla pizza? FUORI! Ho fatto il gioco · Giorno 28/31",
       "published": "2026-12-28T11:15:07+00:00",
-      "views": 701
+      "views": 810
     },
     {
       "id": "BLV8lXCVRFo",
       "title": "Il canestro è sul balcone Ho fatto il gioco · Giorno 27/31",
       "published": "2026-12-27T10:45:20+00:00",
-      "views": 988
-    },
-    {
-      "id": "yYzK6yNsHt4",
-      "title": "Mirage | Teaser Trailer 4k",
-      "published": "2026-12-26T15:00:27+00:00",
-      "views": 151
+      "views": 1082
     }
   ]
 }
