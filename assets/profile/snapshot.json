@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:32:46.945Z",
+  "generatedAt": "2026-12-30T12:51:23.520Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 103
   },
   "contributions": {
-    "total": 2160,
-    "commits": 2090,
+    "total": 2189,
+    "commits": 2119,
     "pullRequests": 9,
     "issues": 3,
     "weeks": [
@@ -1586,7 +1586,11 @@
         },
         {
           "date": "2026-12-29",
-          "count": 20
+          "count": 31
+        },
+        {
+          "date": "2026-12-30",
+          "count": 18
         }
       ]
     ]
@@ -1598,7 +1602,7 @@
       "url": "https://github.com/davide97g/homelab",
       "language": "Swift",
       "stars": 0,
-      "pushedAt": "2026-12-29T13:18:03Z"
+      "pushedAt": "2026-12-30T09:53:01Z"
     },
     {
       "name": "finance-davide-ghiotto",
@@ -1606,7 +1610,7 @@
       "url": "https://github.com/davide97g/finance-davide-ghiotto",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-29T03:54:36Z"
+      "pushedAt": "2026-12-30T08:56:08Z"
     },
     {
       "name": "davideghiotto",
@@ -1643,22 +1647,22 @@
   ],
   "videos": [
     {
+      "id": "o_uvrwH08qI",
+      "title": "In questo gioco la puntina del giradischi sei tu Giorno 30/31",
+      "published": "2026-12-30T11:00:39+00:00",
+      "views": 497
+    },
+    {
       "id": "hwz9R81GKgI",
       "title": "Hai tempo per uno spritz? Ho fatto il gioco · Giorno 29/31",
       "published": "2026-12-29T10:45:02+00:00",
-      "views": 503
+      "views": 656
     },
     {
       "id": "kw5cdn3GD_8",
       "title": "Chiede l'ananas sulla pizza? FUORI! Ho fatto il gioco · Giorno 28/31",
       "published": "2026-12-28T11:15:07+00:00",
-      "views": 810
-    },
-    {
-      "id": "BLV8lXCVRFo",
-      "title": "Il canestro è sul balcone Ho fatto il gioco · Giorno 27/31",
-      "published": "2026-12-27T10:45:20+00:00",
-      "views": 1082
+      "views": 877
     }
   ]
 }

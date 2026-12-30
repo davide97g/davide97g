@@ -38,9 +38,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/label-channel-dark.svg"><img width="100%" src="assets/profile/label-channel-light.svg" alt="Channel — Latest uploads on @davideghi"></picture>
 
 <p>
-<a href="https://www.youtube.com/watch?v=hwz9R81GKgI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="Hai tempo per uno spritz? Ho fatto il gioco · Giorno 29/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=kw5cdn3GD_8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Chiede l'ananas sulla pizza? FUORI! Ho fatto il gioco · Giorno 28/31"></picture></a>
-<a href="https://www.youtube.com/watch?v=BLV8lXCVRFo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Il canestro è sul balcone Ho fatto il gioco · Giorno 27/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=o_uvrwH08qI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-1-dark.svg"><img width="32.6%" src="assets/profile/video-1-light.svg" alt="In questo gioco la puntina del giradischi sei tu Giorno 30/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=hwz9R81GKgI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-2-dark.svg"><img width="32.6%" src="assets/profile/video-2-light.svg" alt="Hai tempo per uno spritz? Ho fatto il gioco · Giorno 29/31"></picture></a>
+<a href="https://www.youtube.com/watch?v=kw5cdn3GD_8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/video-3-dark.svg"><img width="32.6%" src="assets/profile/video-3-light.svg" alt="Chiede l'ananas sulla pizza? FUORI! Ho fatto il gioco · Giorno 28/31"></picture></a>
 </p>
 
 <details>
@@ -71,4 +71,4 @@ The long version lives at **[davide97g.github.io/davide97g](https://davide97g.gi
 
 <br/>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 29 Dec 2026"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/footer-dark.svg"><img width="100%" src="assets/profile/footer-light.svg" alt="Snapshot taken 30 Dec 2026"></picture>
