@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:51:23.520Z",
+  "generatedAt": "2026-12-31T13:07:45.256Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,9 +10,9 @@
     "publicRepos": 103
   },
   "contributions": {
-    "total": 2189,
-    "commits": 2119,
-    "pullRequests": 9,
+    "total": 2206,
+    "commits": 2134,
+    "pullRequests": 11,
     "issues": 3,
     "weeks": [
       [
@@ -1590,27 +1590,23 @@
         },
         {
           "date": "2026-12-30",
-          "count": 18
+          "count": 35
+        },
+        {
+          "date": "2026-12-31",
+          "count": 0
         }
       ]
     ]
   },
   "recent": [
     {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-30T09:53:01Z"
-    },
-    {
       "name": "finance-davide-ghiotto",
       "description": null,
       "url": "https://github.com/davide97g/finance-davide-ghiotto",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-30T08:56:08Z"
+      "pushedAt": "2026-12-30T15:40:11Z"
     },
     {
       "name": "davideghiotto",
@@ -1618,7 +1614,15 @@
       "url": "https://github.com/davide97g/davideghiotto",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-29T03:54:12Z"
+      "pushedAt": "2026-12-30T14:23:55Z"
+    },
+    {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2026-12-30T14:11:11Z"
     },
     {
       "name": "autocratico",
@@ -1647,22 +1651,22 @@
   ],
   "videos": [
     {
+      "id": "X9HSUK-WYW0",
+      "title": "Che fai a capodanno? L'ultimo gioco · Giorno 31/31",
+      "published": "2026-12-31T11:15:02+00:00",
+      "views": 765
+    },
+    {
       "id": "o_uvrwH08qI",
       "title": "In questo gioco la puntina del giradischi sei tu Giorno 30/31",
       "published": "2026-12-30T11:00:39+00:00",
-      "views": 497
+      "views": 861
     },
     {
       "id": "hwz9R81GKgI",
       "title": "Hai tempo per uno spritz? Ho fatto il gioco · Giorno 29/31",
       "published": "2026-12-29T10:45:02+00:00",
-      "views": 656
-    },
-    {
-      "id": "kw5cdn3GD_8",
-      "title": "Chiede l'ananas sulla pizza? FUORI! Ho fatto il gioco · Giorno 28/31",
-      "published": "2026-12-28T11:15:07+00:00",
-      "views": 877
+      "views": 655
     }
   ]
 }
