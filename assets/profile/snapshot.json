@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:07:45.256Z",
+  "generatedAt": "2027-01-01T13:40:30.806Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -1595,6 +1595,10 @@
         {
           "date": "2026-12-31",
           "count": 0
+        },
+        {
+          "date": "2027-01-01",
+          "count": 0
         }
       ]
     ]
@@ -1654,19 +1658,19 @@
       "id": "X9HSUK-WYW0",
       "title": "Che fai a capodanno? L'ultimo gioco · Giorno 31/31",
       "published": "2026-12-31T11:15:02+00:00",
-      "views": 765
+      "views": 1022
     },
     {
       "id": "o_uvrwH08qI",
       "title": "In questo gioco la puntina del giradischi sei tu Giorno 30/31",
       "published": "2026-12-30T11:00:39+00:00",
-      "views": 861
+      "views": 905
     },
     {
       "id": "hwz9R81GKgI",
       "title": "Hai tempo per uno spritz? Ho fatto il gioco · Giorno 29/31",
       "published": "2026-12-29T10:45:02+00:00",
-      "views": 655
+      "views": 657
     }
   ]
 }
