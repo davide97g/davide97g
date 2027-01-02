@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:40:30.806Z",
+  "generatedAt": "2027-01-02T12:15:40.219Z",
   "user": {
     "name": "Davide Ghiotto",
     "login": "davide97g",
@@ -10,8 +10,8 @@
     "publicRepos": 103
   },
   "contributions": {
-    "total": 2206,
-    "commits": 2134,
+    "total": 2211,
+    "commits": 2139,
     "pullRequests": 11,
     "issues": 3,
     "weeks": [
@@ -1598,6 +1598,10 @@
         },
         {
           "date": "2027-01-01",
+          "count": 5
+        },
+        {
+          "date": "2027-01-02",
           "count": 0
         }
       ]
@@ -1605,12 +1609,28 @@
   },
   "recent": [
     {
+      "name": "homelab",
+      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
+      "url": "https://github.com/davide97g/homelab",
+      "language": "Swift",
+      "stars": 0,
+      "pushedAt": "2027-01-01T21:18:43Z"
+    },
+    {
       "name": "finance-davide-ghiotto",
       "description": null,
       "url": "https://github.com/davide97g/finance-davide-ghiotto",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-30T15:40:11Z"
+      "pushedAt": "2027-01-01T21:01:33Z"
+    },
+    {
+      "name": "calorico",
+      "description": "Contacalorie e diario di macronutrienti in italiano, costruito attorno ai prodotti dei supermercati italiani. React + Fastify + Postgres, PWA installabile, AGPL-3.0.",
+      "url": "https://github.com/davide97g/calorico",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushedAt": "2027-01-01T15:37:23Z"
     },
     {
       "name": "davideghiotto",
@@ -1618,15 +1638,7 @@
       "url": "https://github.com/davide97g/davideghiotto",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-30T14:23:55Z"
-    },
-    {
-      "name": "homelab",
-      "description": "Everything that runs on my homelab: apps, stacks, runbooks, one repo",
-      "url": "https://github.com/davide97g/homelab",
-      "language": "Swift",
-      "stars": 0,
-      "pushedAt": "2026-12-30T14:11:11Z"
+      "pushedAt": "2027-01-01T15:28:33Z"
     },
     {
       "name": "autocratico",
@@ -1643,14 +1655,6 @@
       "language": "TypeScript",
       "stars": 0,
       "pushedAt": "2026-12-28T23:11:59Z"
-    },
-    {
-      "name": "riddle",
-      "description": null,
-      "url": "https://github.com/davide97g/riddle",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-12-28T23:11:59Z"
     }
   ],
   "videos": [
@@ -1658,7 +1662,7 @@
       "id": "X9HSUK-WYW0",
       "title": "Che fai a capodanno? L'ultimo gioco · Giorno 31/31",
       "published": "2026-12-31T11:15:02+00:00",
-      "views": 1022
+      "views": 1024
     },
     {
       "id": "o_uvrwH08qI",
